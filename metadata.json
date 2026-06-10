@@ -1,0 +1,6 @@
+{
+  "name": "Komutual Creative Studio",
+  "description": "An elegant, high-fidelity landing page for Komutual, a premier creative studio specializing in social media, UI design, and custom illustration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
